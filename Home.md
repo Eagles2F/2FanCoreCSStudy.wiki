@@ -51,4 +51,4 @@ Welcome to the 2FanAlgorithmStudy wiki!
    * Word
    * Phrase
    * Syntax Based
- 
+* EM Algorithm
