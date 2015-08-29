@@ -2,7 +2,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 
 ##Basic Data Structure & Algorithm Studying Notes:
 **Authored By [Eagles2F](https://github.com/Eagles2F)**
-###Algorithm:
+###Basic Algorithm:
 * Binary Search
 * Divide And Conquer
 * Backtracking
@@ -31,3 +31,5 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Hash Table
 * Queues
 * Disjoint Set
+
+###Machine Learning Algorithms
