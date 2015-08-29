@@ -52,3 +52,5 @@ Welcome to the 2FanAlgorithmStudy wiki!
    * Phrase
    * Syntax Based
 * EM Algorithm
+* Latent Dirichlet Allocation
+* Primary Component Analysis
