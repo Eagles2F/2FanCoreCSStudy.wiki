@@ -40,4 +40,15 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Discrete Markov Chain
 * Neural Network
 * Extreme Learning Machine
+* K-nearest neighbor
+* collaborative filtering
+* String similarity
+ * Hamming distance
+ * Levenshtein distance
+* Machine Translation
+ * Rule-based
+ * Statistical(IBM model 1/2, Mose)
+   * Word
+   * Phrase
+   * Syntax Based
  
