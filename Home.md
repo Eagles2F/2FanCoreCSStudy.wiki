@@ -22,6 +22,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 
 ###Data Structure:
 * Graph
+ * Dijkstra
 * Tree
  * Balanced Tree
  * Trie
@@ -33,3 +34,10 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Disjoint Set
 
 ###Applied Machine Learning or AI Stuff
+* Linear Regression
+* Polynomial Regression
+* Support Vector Machine
+* Discrete Markov Chain
+* Neural Network
+* Extreme Learning Machine
+ 
