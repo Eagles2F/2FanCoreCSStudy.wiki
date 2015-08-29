@@ -1,9 +1,8 @@
 Welcome to the 2FanLeetcode wiki!
 
-#Basic Data Structure & Algorithm Concepts:
-**Studying notes from [Eagles2F](https://github.com/Eagles2F)**
+##Basic Data Structure & Algorithm Studying Notes:
+**Authored By [Eagles2F](https://github.com/Eagles2F)**
 
-**May grow into a tree structure after studying more**
 * Binary Search
 * Divide And Conquer
 * Backtracking
@@ -20,4 +19,10 @@ Welcome to the 2FanLeetcode wiki!
 * Stack
 * Heap
 * Trie
-*
+* Topological Sort
+* Hash Table
+* Bit Manipulation
+* Union Find
+* Two Pointers
+* String
+* Math
