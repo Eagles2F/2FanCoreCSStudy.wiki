@@ -2,7 +2,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 
 ##Basic Data Structure & Algorithm Studying Notes:
 **Authored By [Eagles2F](https://github.com/Eagles2F)**
-
+###Algorithm:
 * Binary Search
 * Divide And Conquer
 * Backtracking
@@ -13,16 +13,21 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Dynamic Programming
 * Greedy
 * Recursion
-* Graph
-* Tree
-* Array
-* Stack
-* Heap
-* Trie
 * Topological Sort
-* Hash Table
 * Bit Manipulation
 * Union Find
 * Two Pointers
-* String
 * Math
+* String
+
+###Data Structure:
+* Graph
+* Tree
+ * Balanced Tree
+ * Trie
+* Array
+* Stack
+* Heap
+* Hash Table
+* Queues
+* Disjoint Set
