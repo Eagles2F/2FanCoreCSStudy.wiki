@@ -32,4 +32,4 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Queues
 * Disjoint Set
 
-###AI Stuff I learned
+###Applied Machine Learning or AI Stuff
