@@ -1,4 +1,4 @@
-Welcome to the 2FanLeetcode wiki!
+Welcome to the 2FanAlgorithmStudy wiki!
 
 ##Basic Data Structure & Algorithm Studying Notes:
 **Authored By [Eagles2F](https://github.com/Eagles2F)**
