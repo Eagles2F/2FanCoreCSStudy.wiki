@@ -13,11 +13,14 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Dynamic Programming
 * Greedy
 * Recursion
+ * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
 * Topological Sort
 * Bit Manipulation
 * Union Find
 * Two Pointers
 * Math
+ * [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/)
+ * [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/)
 * String
 
 ###Data Structure:
@@ -25,11 +28,13 @@ Welcome to the 2FanAlgorithmStudy wiki!
  * Dijkstra
 * Tree
  * Balanced Tree
+  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
  * Trie
 * Array
 * Stack
 * Heap
 * Hash Table
+ * [Major Element](https://leetcode.com/problems/majority-element/)
 * Queues
 * Disjoint Set
 
