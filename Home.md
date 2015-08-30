@@ -37,9 +37,9 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Tree
  * Balanced Tree
  * Binary Tree
-   * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
-   * [Same Tree](https://leetcode.com/problems/same-tree/)
-   * [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/)
+    * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+    * [Same Tree](https://leetcode.com/problems/same-tree/)
+    * [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/)
  * Trie
  * Binary Search Tree: all keys in left tree must be less than root key not just left child.
    * [validate binary search tree](https://leetcode.com/problems/validate-binary-search-tree/)
