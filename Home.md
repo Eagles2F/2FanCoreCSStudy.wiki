@@ -45,10 +45,12 @@ Welcome to the 2FanAlgorithmStudy wiki!
    * [validate binary search tree](https://leetcode.com/problems/validate-binary-search-tree/)
 * Array
 * Stack
+  * [Implement Queue using stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
 * Heap
 * Hash Table
  * [Major Element](https://leetcode.com/problems/majority-element/)
 * Queues
+ * [Implement Stacks using Queues](https://leetcode.com/problems/implement-stack-using-queues/)
 * Disjoint Set
 
 ###Applied Machine Learning or AI Stuff
