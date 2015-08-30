@@ -6,7 +6,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Binary Search
 * Divide And Conquer
 * Backtracking
-  * (Unique Path)[https://leetcode.com/problems/unique-paths/]
+  * [Unique Path](https://leetcode.com/problems/unique-paths/)
 * Sort
 * Depth-First Search
   * Pre-order: parent, left child, right child
