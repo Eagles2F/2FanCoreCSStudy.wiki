@@ -14,6 +14,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+ * [Same Tree](https://leetcode.com/problems/same-tree/)
 * Topological Sort
 * Bit Manipulation
 * Union Find
@@ -28,7 +29,10 @@ Welcome to the 2FanAlgorithmStudy wiki!
  * Dijkstra
 * Tree
  * Balanced Tree
-  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+ * Binary Tree
+   * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+   * [Same Tree](https://leetcode.com/problems/same-tree/)
+   * [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/)
  * Trie
 * Array
 * Stack
