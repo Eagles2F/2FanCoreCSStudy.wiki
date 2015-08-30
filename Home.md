@@ -15,7 +15,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
   * Post-order
 * Breadth-First Search
   * Level-order: 
-* Dynamic Programming
+* Dynamic Programming: Top-Down vs Bottom up
   * [Climb Stairs](https://leetcode.com/problems/climbing-stairs/)
   * Memorization: [Unique Path](https://leetcode.com/problems/unique-paths/)
 * Greedy
