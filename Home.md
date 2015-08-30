@@ -6,6 +6,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Binary Search
 * Divide And Conquer
 * Backtracking
+  * (Unique Path)[https://leetcode.com/problems/unique-paths/]
 * Sort
 * Depth-First Search
   * Pre-order: parent, left child, right child
@@ -15,6 +16,8 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Breadth-First Search
   * Level-order: 
 * Dynamic Programming
+  * [Climb Stairs](https://leetcode.com/problems/climbing-stairs/)
+  * Memorization: [Unique Path](https://leetcode.com/problems/unique-paths/)
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
