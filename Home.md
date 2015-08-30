@@ -7,7 +7,6 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Divide And Conquer
 * Backtracking
 * Sort
-* Linked List
 * Depth-First Search
   * Pre-order: parent, left child, right child
   * In-order
