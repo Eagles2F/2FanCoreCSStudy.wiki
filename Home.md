@@ -9,16 +9,24 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Sort
 * Linked List
 * Depth-First Search
+  * Pre-order: parent, left child, right child
+  * In-order
+    * [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
+  * Post-order
 * Breadth-First Search
+  * Level-order: 
 * Dynamic Programming
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
  * [Same Tree](https://leetcode.com/problems/same-tree/)
+ * [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
+ * [Top Down recursion Validate Binary Tree](https://leetcode.com/problems/validate-binary-search-tree/)
 * Topological Sort
 * Bit Manipulation
 * Union Find
-* Two Pointers
+* Two Pointers(linked list trick)
+  * [Remove Nth from the end of list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
 * Math
  * [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/)
  * [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/)
@@ -34,6 +42,8 @@ Welcome to the 2FanAlgorithmStudy wiki!
    * [Same Tree](https://leetcode.com/problems/same-tree/)
    * [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/)
  * Trie
+ * Binary Search Tree: all keys in left tree must be less than root key not just left child.
+   * [validate binary search tree](https://leetcode.com/problems/validate-binary-search-tree/)
 * Array
 * Stack
 * Heap
