@@ -17,7 +17,8 @@ Welcome to the 2FanAlgorithmStudy wiki!
   * Level-order: 
 * Dynamic Programming: Top-Down vs Bottom up
   * [Climb Stairs](https://leetcode.com/problems/climbing-stairs/)
-  * Memorization: [Unique Path](https://leetcode.com/problems/unique-paths/)
+  * Memorization: [Unique Path i](https://leetcode.com/problems/unique-paths/)
+  * Bottom up: [Unique Path ii](https://leetcode.com/problems/unique-paths-ii/)
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
