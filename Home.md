@@ -33,7 +33,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 
 ###Data Structure:
 * Graph
- * Dijkstra
+ * [Dijkstra](https://github.com/Eagles2F/Packet_Switching_Project/blob/master/yifanl_Project_5_18756/yifanl_Project_5_18756/andrewid_Project_5_18756/src/RoutingAgorithm/DijkstraRouting.java)
 * Tree
  * Balanced Tree
  * Binary Tree
