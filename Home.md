@@ -4,6 +4,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 **Authored By [Eagles2F](https://github.com/Eagles2F)**
 ###Basic Algorithm:
 * Binary Search
+  * [Search Insert Index](https://leetcode.com/problems/search-insert-position/)
 * Divide And Conquer
 * Backtracking
   * [Unique Path](https://leetcode.com/problems/unique-paths/)
