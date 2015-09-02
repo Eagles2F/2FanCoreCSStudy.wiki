@@ -51,7 +51,7 @@ Welcome to the 2FanAlgorithmStudy wiki!
 * Array
 * Stack
   * [Implement Queue using stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
-* Heap
+* [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure))
 * Hash Table
  * [Major Element](https://leetcode.com/problems/majority-element/)
 * Queues
