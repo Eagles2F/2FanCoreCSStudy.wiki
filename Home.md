@@ -20,6 +20,8 @@ Welcome to the 2FanAlgorithmStudy wiki!
   * [Climb Stairs](https://leetcode.com/problems/climbing-stairs/)
   * Memorization: [Unique Path i](https://leetcode.com/problems/unique-paths/)
   * Bottom up: [Unique Path ii](https://leetcode.com/problems/unique-paths-ii/)
+  * [Max SubArray Problem](https://en.wikipedia.org/wiki/Maximum_subarray_problem)
+  * [Interesting](http://www.geeksforgeeks.org/dynamic-programming-set-14-maximum-sum-increasing-subsequence/)
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
