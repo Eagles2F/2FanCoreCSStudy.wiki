@@ -4,6 +4,8 @@
 * Backtracking
   * [Unique Path](https://leetcode.com/problems/unique-paths/)
 * Sort
+  * [QuickSort](http://www.sorting-algorithms.com/quick-sort)
+  * [MergeSort](https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms)
 * Depth-First Search
   * Pre-order: parent, left child, right child
   * In-order
