@@ -1,4 +1,4 @@
-Welcome to the 2FanAlgorithmStudy wiki!
+Welcome to my wiki!
 
 ##Core CS 101 Studying Notes:
 **Authored By [Eagles2F](https://github.com/Eagles2F)**
