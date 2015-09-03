@@ -16,12 +16,14 @@ Welcome to the 2FanAlgorithmStudy wiki!
   * Post-order
 * Breadth-First Search
   * Level-order: 
-* Dynamic Programming: Top-Down vs Bottom up
+* Dynamic Programming: Top-Down(Memorization) vs Bottom up(Tabulation)
+  * [Optimal Substructure](http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/)
+  * [Overlapping Subproblem](http://www.geeksforgeeks.org/dynamic-programming-set-1/)
   * [Climb Stairs](https://leetcode.com/problems/climbing-stairs/)
   * Memorization: [Unique Path i](https://leetcode.com/problems/unique-paths/)
-  * Bottom up: [Unique Path ii](https://leetcode.com/problems/unique-paths-ii/)
-  * [Max SubArray Problem](https://en.wikipedia.org/wiki/Maximum_subarray_problem)
-  * [Interesting](http://www.geeksforgeeks.org/dynamic-programming-set-14-maximum-sum-increasing-subsequence/)
+  * Tabulation: [Unique Path ii](https://leetcode.com/problems/unique-paths-ii/)
+  * [Max SubArray Problem](https://leetcode.com/problems/maximum-subarray/)
+     * [Kadane's algorithm](http://www.algorithmist.com/index.php/Kadane's_Algorithm)
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
