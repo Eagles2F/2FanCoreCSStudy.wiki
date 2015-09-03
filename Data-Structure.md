@@ -17,6 +17,7 @@
 * [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure))
   * [Merge k sorted lists](https://leetcode.com/problems/merge-k-sorted-lists/)
 * Hash Table
+ * Implement Hash Table in Java with only one array
  * Collision Resolution: Separate Chaining and Open Addressing
  * [Major Element](https://leetcode.com/problems/majority-element/)
 * Queues
