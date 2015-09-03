@@ -16,7 +16,7 @@
   * [Implement Queue using stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
 * [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure))
   * [Merge k sorted lists](https://leetcode.com/problems/merge-k-sorted-lists/)
-* Hash Table
+* [Hash Table](http://algs4.cs.princeton.edu/34hash/)
  * Implement Hash Table in Java with only one array
  * Collision Resolution: Separate Chaining and Open Addressing
  * [Major Element](https://leetcode.com/problems/majority-element/)
