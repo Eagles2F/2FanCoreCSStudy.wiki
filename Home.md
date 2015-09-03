@@ -2,8 +2,8 @@ Welcome to the 2FanAlgorithmStudy wiki!
 
 ##Basic Data Structure & Algorithm Studying Notes:
 **Authored By [Eagles2F](https://github.com/Eagles2F)**
-###Basic Algorithm:
-
+###Basic Algorithm
+###Data Structure
 ###Applied Machine Learning or AI Stuff
 * Linear Regression
 * Polynomial Regression
