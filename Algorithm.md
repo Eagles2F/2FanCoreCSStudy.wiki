@@ -1,6 +1,7 @@
 * Binary Search
   * [Search Insert Index](https://leetcode.com/problems/search-insert-position/)
 * Divide And Conquer
+  * [MergeSort](https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms)
 * Backtracking
   * [Unique Path](https://leetcode.com/problems/unique-paths/)
 * Sort
