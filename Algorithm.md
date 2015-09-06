@@ -15,8 +15,8 @@
   * Graph Reachability problem
   * Path finding problem
   * [Longest Increasing Continuous Subsequence in a matrix](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
-  * [Topological Sort Problem]
-  * [Directed cycle detection]
+  * [Topological Sort Problem]:Reverse post-order of DFS by using a stack to memorize
+  * [Directed cycle detection]:If a topological sort doesn't exist then there is a cycle.
   * Basis for harder problem: directed-euler-path, strongly-connected components
 * Breadth-First Search
   * Tree Level-order Traversal: Using a FIFO Queue
@@ -36,7 +36,6 @@
  * [Same Tree](https://leetcode.com/problems/same-tree/)
  * [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
  * [Top Down recursion Validate Binary Tree](https://leetcode.com/problems/validate-binary-search-tree/)
-* Topological Sort
 * Bit Manipulation
 * Union Find
 * Two Pointers(linked list trick)
