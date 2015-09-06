@@ -8,10 +8,11 @@
   * [QuickSort](http://www.sorting-algorithms.com/quick-sort)
   * [MergeSort](https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms)
 * Depth-First Search
-  * Pre-order: parent, left child, right child
+  * Pre-order: enqueue before calling DFS()
   * In-order
     * [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
-  * Post-order
+  * Post-order: enqueue after calling DFS()
+  * Reverse-post-order: push stack after calling DFS()
   * Graph Reachability problem
   * Path finding problem
   * [Longest Increasing Continuous Subsequence in a matrix](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
