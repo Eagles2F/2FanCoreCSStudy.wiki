@@ -12,6 +12,9 @@
   * In-order
     * [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
   * Post-order
+  * Graph Reachability problem
+  * Path finding problem
+  * [Longest Increasing Continuous Subsequence in a matrix](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
 * Breadth-First Search
   * Level-order: 
 * Dynamic Programming: Top-Down(Memorization) vs Bottom up(Tabulation)
