@@ -15,6 +15,9 @@
   * Graph Reachability problem
   * Path finding problem
   * [Longest Increasing Continuous Subsequence in a matrix](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
+  * [Topological Sort Problem]
+  * [Directed cycle detection]
+  * Basis for harder problem: directed-euler-path, strongly-connected components
 * Breadth-First Search
   * Level-order: 
 * Dynamic Programming: Top-Down(Memorization) vs Bottom up(Tabulation)
