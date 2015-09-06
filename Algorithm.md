@@ -19,7 +19,9 @@
   * [Directed cycle detection]
   * Basis for harder problem: directed-euler-path, strongly-connected components
 * Breadth-First Search
-  * Level-order: 
+  * Tree Level-order Traversal: Using a FIFO Queue
+  * Multiple-Source-Shortest-Paths: Enqueuing all source vertices firstly.
+  * Web crawler
 * Dynamic Programming: Top-Down(Memorization) vs Bottom up(Tabulation)
   * [Optimal Substructure](http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/)
   * [Overlapping Subproblem](http://www.geeksforgeeks.org/dynamic-programming-set-1/)
