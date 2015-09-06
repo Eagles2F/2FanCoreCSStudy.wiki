@@ -1,7 +1,7 @@
-GFS
-BigTable
-ZooKeeper
-Instagram
-Uber
-Spotify
-Netflix
+* GFS
+* BigTable
+* ZooKeeper
+* Instagram
+* Uber
+* Spotify
+* Netflix
