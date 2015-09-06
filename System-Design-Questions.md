@@ -5,3 +5,4 @@
 * Uber
 * Spotify
 * Netflix
+* Design a platform list Nylas Sync Engine
