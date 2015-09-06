@@ -31,6 +31,8 @@
   * Tabulation: [Unique Path ii](https://leetcode.com/problems/unique-paths-ii/)
   * [Max SubArray Problem](https://leetcode.com/problems/maximum-subarray/)
      * [Kadane's algorithm](http://www.algorithmist.com/index.php/Kadane's_Algorithm)
+  * [Longest increasing subsequence I](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence/)
+  * [Longest increasing subsequence II](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
 * Greedy
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
