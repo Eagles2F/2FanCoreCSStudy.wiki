@@ -34,6 +34,7 @@
   * [Longest increasing subsequence I](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence/)
   * [Longest increasing subsequence II](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
 * Greedy
+ * [Beat Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
 * Recursion
  * [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
  * [Same Tree](https://leetcode.com/problems/same-tree/)
