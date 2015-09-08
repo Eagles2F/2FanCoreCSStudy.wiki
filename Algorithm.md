@@ -33,6 +33,7 @@
      * [Kadane's algorithm](http://www.algorithmist.com/index.php/Kadane's_Algorithm)
   * [Longest increasing subsequence I](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence/)
   * [Longest increasing subsequence II](http://www.lintcode.com/en/problem/longest-increasing-continuous-subsequence-ii/)
+  * [Max Square](https://leetcode.com/problems/maximal-square/)
 * Greedy
  * [Beat Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
 * Recursion
