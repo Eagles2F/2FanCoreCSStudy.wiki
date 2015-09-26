@@ -6,6 +6,7 @@
    > Lower and Higher Bounds: a closed interval which surely contains the first x for which p(x) is true
  
    > Just remember to always test your code on a two-element set where the predicate is false for the first element and true for the second.
+
    > Solution: Understand problem, Design a predicate, Proves main theorem works, Code up!
 
 * Divide And Conquer
