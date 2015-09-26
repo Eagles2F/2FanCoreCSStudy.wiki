@@ -2,6 +2,11 @@
   * [Search Insert Index](https://leetcode.com/problems/search-insert-position/)
 
    > Main Theorem: Binary search can be used if and only if for all x in S, p(x) implies p(y) for all y>x.
+   
+   > Lower and Higher Bounds: a closed interval which surely contains the first x for which p(x) is true
+ 
+   > Just remember to always test your code on a two-element set where the predicate is false for the first element and true for the second.
+   > Solution: Understand problem, Design a predicate, Proves main theorem works, Code up!
 
 * Divide And Conquer
   * [MergeSort](https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms)
