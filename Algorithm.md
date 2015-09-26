@@ -1,5 +1,6 @@
-* Binary Search
+* [Binary Search](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
   * [Search Insert Index](https://leetcode.com/problems/search-insert-position/)
+
 * Divide And Conquer
   * [MergeSort](https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms)
 * Backtracking
