@@ -1,6 +1,6 @@
 * [Binary Search](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
   * [Search Insert Index](https://leetcode.com/problems/search-insert-position/)
-
+  * [Sqrt](https://leetcode.com/problems/sqrtx/)
    > Main Theorem: Binary search can be used if and only if for all x in S, p(x) implies p(y) for all y>x.
    
    > Lower and Higher Bounds: a closed interval which surely contains the first x for which p(x) is true
