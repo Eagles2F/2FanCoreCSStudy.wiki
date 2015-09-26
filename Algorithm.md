@@ -1,6 +1,8 @@
 * [Binary Search](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
   * [Search Insert Index](https://leetcode.com/problems/search-insert-position/)
 
+   > Main Theorem: Binary search can be used if and only if for all x in S, p(x) implies p(y) for all y>x.
+
 * Divide And Conquer
   * [MergeSort](https://www.khanacademy.org/computing/computer-science/algorithms/merge-sort/a/divide-and-conquer-algorithms)
 * Backtracking
