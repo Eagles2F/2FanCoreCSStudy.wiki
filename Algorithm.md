@@ -52,6 +52,7 @@
  * [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
  * [Top Down recursion Validate Binary Tree](https://leetcode.com/problems/validate-binary-search-tree/)
 * Bit Manipulation
+ * [Single Number](https://leetcode.com/problems/single-number/) Xor is associative and commutative
 * Union Find
 * Two Pointers(linked list trick)
   * [Remove Nth from the end of list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
